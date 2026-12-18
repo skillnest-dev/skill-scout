@@ -1,0 +1,11 @@
+{
+  "name": "skill-scout",
+  "owner": { "name": "skillnest-dev" },
+  "plugins": [
+    {
+      "name": "skill-scout",
+      "source": "./",
+      "description": "Find the right Claude Code skill for your task and scan it for risky code before you install it, or audit the skills you already have."
+    }
+  ]
+}
